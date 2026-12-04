@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+outputs/history.jsonl
+data/*.csv
+!data/synthetic_dev_set.csv
